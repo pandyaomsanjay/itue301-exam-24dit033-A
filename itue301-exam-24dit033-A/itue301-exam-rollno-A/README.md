@@ -103,7 +103,7 @@ With 3 instances behind a load balancer, each instance has its **own** `node-cac
 | Duplicate key (code 11000) | 409 | `{ success:false, message:"Duplicate value: email already exists" }` |
 | `CastError` (bad ObjectId) | 400 | `{ success:false, message:"Invalid originHubId: abc" }` |
 
-## 11. Screenshots checklist for `[RollNo]_SetA_Report.pdf`
+## 11. Screenshots checklist for `[24DIT033]_SetA_Report.pdf`
 
 1. MyParcelsPage with ParcelCards, status badges and the filter
 2. Postman: `POST /api/v1/parcels` → 201
